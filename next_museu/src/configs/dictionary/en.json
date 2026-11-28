@@ -23,6 +23,24 @@
     "dark": "Dark",
     "light": "Light"
   },
+  "accountProfile": {
+    "personalData": "Personal details",
+    "name": "Full name",
+    "phone": "Phone number",
+    "cpf": "CPF (Brazilian taxpayer ID)",
+    "missing": "Not registered",
+    "bookings": "My registrations",
+    "active": "Upcoming and ongoing",
+    "past": "Past events",
+    "cancelled": "Cancelled registrations",
+    "noActive": "You have no registrations for upcoming events.",
+    "noPast": "You have no registrations for past events.",
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "otherStatus": "Status not available",
+    "unavailable": "Your details and registrations could not be loaded. Please try again later.",
+    "viewSchedule": "View schedule"
+  },
   "profilePhoto": {
     "title": "My profile",
     "label": "Profile photo",

@@ -4,6 +4,7 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { JwtModule } from '@nestjs/jwt';
 import { EmailModule } from '../email/email.module';
+import { EventBooking } from '../event/entities/eventbooking.entity';
 import { Usuario } from '../usuario/entities/usuario.entity';
 import { UsuarioModule } from '../usuario/usuario.module';
 import { LocalAuthenticationGuard } from './config/guards/localAuthentication.guard';
@@ -12,6 +13,7 @@ import { FacebookOAuthStrategy } from './config/strategy/providers/facebook-oaut
 import { GitHubOAuthStrategy } from './config/strategy/providers/github-oauth.strategy';
 import { GoogleOAuthStrategy } from './config/strategy/providers/google-oauth.strategy';
 import { AccountController } from './controllers/account.controller';
+import { AccountProfileController } from './controllers/account-profile.controller';
 import { AuthenticationController } from './controllers/authentication.controller';
 import { OAuthController } from './controllers/oauth.controller';
 import { ProfileAvatarController } from './controllers/profile-avatar.controller';
@@ -30,6 +32,7 @@ import { JwtRefreshTokenStrategy } from './config/strategy/jwt/jwt-refresh-token
 
 const moduleController = [
   AccountController,
+  AccountProfileController,
   AuthenticationController,
   TwoFactorAuthenticationController,
   OAuthController,
@@ -54,7 +57,7 @@ const moduleProviders = [
 
 @Module({
   imports: [
-    TypeOrmModule.forFeature([Usuario, Session, Account, Credentials]),
+    TypeOrmModule.forFeature([Usuario, Session, Account, Credentials, EventBooking]),
     forwardRef(() => EmailModule),
     forwardRef(() => UsuarioModule),
     ConfigModule,
