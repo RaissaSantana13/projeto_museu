@@ -40,7 +40,7 @@ export function SignInForm() {
     if (!state.status) return;
     if (state.status >= 200 && state.status < 300) {
       toast.success('Login efetuado com sucesso.');
-      router.push(isAdmin(state.dados?.roles) ? '/dashboard' : '/museu');
+      router.push(isAdmin(state.dados?.roles) ? '/dashboard' : '/');
       router.refresh();
     } else {
       toast.error(state.mensagem ?? 'E-mail ou senha inválidos.');
