@@ -43,18 +43,3 @@ COPY --chown=node:node package*.json ./
 EXPOSE 3000
 
 CMD ["npm", "run", "start:prod"]
-
-# Alvo opcional para o Compose local com Supabase.
-FROM runner AS runner-supabase
-USER root
-ADD --checksum=sha256:700723581420dd1ac98fd7e9ac529f0ef210eadcaf87fc868a3ad7d114c2f3b7 \
-    --chmod=644 \
-    https://supabase-downloads.s3-ap-southeast-1.amazonaws.com/prod/ssl/prod-ca-2021.crt \
-    /usr/local/share/ca-certificates/supabase-ca.crt
-RUN chmod 755 /usr/local/share/ca-certificates
-ENV NODE_EXTRA_CA_CERTS=/usr/local/share/ca-certificates/supabase-ca.crt
-USER node
-RUN test -r "$NODE_EXTRA_CA_CERTS"
-
-# Mantém o alvo padrão da publicação igual ao anterior.
-FROM runner AS production

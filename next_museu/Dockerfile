@@ -19,8 +19,6 @@ COPY --from=deps /usr/src/app/node_modules ./node_modules
 COPY . .
 
 ENV NEXT_TELEMETRY_DISABLED=1
-# Apenas o endereço público da API é incorporado ao código do navegador.
-ARG NEXT_PUBLIC_API_URL
 
 # Gera a saída "standalone" (configurado em next.config.ts)
 RUN npm run build
