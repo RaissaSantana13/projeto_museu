@@ -23,6 +23,24 @@
     "dark": "Oscuro",
     "light": "Claro"
   },
+  "accountProfile": {
+    "personalData": "Datos personales",
+    "name": "Nombre completo",
+    "phone": "Teléfono",
+    "cpf": "CPF",
+    "missing": "No registrado",
+    "bookings": "Mis inscripciones",
+    "active": "Próximos y en curso",
+    "past": "Eventos finalizados",
+    "cancelled": "Inscripciones canceladas",
+    "noActive": "No tienes inscripciones para próximos eventos.",
+    "noPast": "No tienes inscripciones en eventos finalizados.",
+    "pending": "Pendiente",
+    "confirmed": "Confirmada",
+    "otherStatus": "Estado sin indicar",
+    "unavailable": "No se pudieron cargar tus datos e inscripciones. Inténtalo más tarde.",
+    "viewSchedule": "Ver programación"
+  },
   "profilePhoto": {
     "title": "Mi perfil",
     "label": "Foto de perfil",

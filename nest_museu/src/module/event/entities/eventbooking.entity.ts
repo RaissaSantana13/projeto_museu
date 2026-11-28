@@ -32,7 +32,7 @@ export class EventBooking extends BaseEntity {
   visitor!: Visitor;
 
   @ManyToOne(() => Usuario, { nullable: true })
-  @JoinColumn({ name: 'id_usuario' })
+  @JoinColumn({ name: 'id_user' })
   usuario!: Usuario;
 
   //@ManyToOne(() => Group, { nullable: true })
